@@ -37,14 +37,8 @@ if "home_nex_plus_button" not in home_text:
         "    onOpenExplore: () -> Unit,\n    onOpenPremium: () -> Unit,\n",
         1,
     )
-    anchor = """        }
-
-        Spacer(modifier = Modifier.height(14.dp))
-
-        // Central Holographic Glass Sphere + Orbital Rings + Crystalline Core"""
-    replacement = """        }
-
-        // FREE status and direct NEX PLUS access, kept together near the top of Home.
+    anchor = "        // Central Holographic Glass Sphere + Orbital Rings + Crystalline Core"
+    replacement = """        // FREE status and direct NEX PLUS access, kept together near the top of Home.
         Spacer(modifier = Modifier.height(10.dp))
         Row(
             modifier = Modifier.fillMaxWidth(),
