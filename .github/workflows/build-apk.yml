@@ -36,9 +36,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ZIP_FILE="$(find . -maxdepth 1 -type f -iname '*.zip' -print -quit)"
-          if [[ -z "$ZIP_FILE" ]]; then
-            echo "No project ZIP found in the repository root."
+          ZIP_FILE="nexdns222.zip"
+          if [[ ! -f "$ZIP_FILE" ]]; then
+            echo "Expected project archive nexds222.zip was not found in the repository root."
             exit 1
           fi
           mkdir -p project
